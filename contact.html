@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Alex Smith | Internships and Collaboration</title>
+  <meta name="description" content="Contact Alex Smith about internships, student projects, hackathons or freelance collaboration by email, GitHub or LinkedIn.">
+  <meta name="author" content="Alex Smith">
+
+  <link rel="canonical" href="https://www.example.com/contact.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alex Smith's Portfolio">
+  <meta property="og:title" content="Contact Alex Smith | Internships and Collaboration">
+  <meta property="og:description" content="Contact Alex Smith about internships, student projects, hackathons or freelance collaboration by email, GitHub or LinkedIn.">
+  <meta property="og:url" content="https://www.example.com/contact.html">
+  <meta property="og:image" content="https://www.example.com/assets/images/og-image.png">
+  <meta property="og:image:alt" content="Alex Smith, Computer Science and Engineering student portfolio">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <p><a href="index.html">Alex Smith's Portfolio</a></p>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <h1>Contact me</h1>
+    <p>I am open to hearing about internships, project collaboration and hackathon teams.</p>
+
+    <section aria-labelledby="form-title">
+      <h2 id="form-title">Send a message</h2>
+      <p id="form-note">All four fields are required. This is a demonstration form: it checks your entries but does <strong>not send</strong> them, because no backend or form service is connected. To reach me, use the email address under Other ways to reach me.</p>
+      <noscript><p>The form needs JavaScript. Please email <a href="mailto:alex.smith@example.com">alex.smith@example.com</a> instead.</p></noscript>
+
+      <form id="contact-form" method="post" aria-labelledby="form-title" aria-describedby="form-note">
+        <div class="field">
+          <label for="name">Full name</label>
+          <p id="name-hint" class="hint">Enter your first and last name.</p>
+          <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-hint name-error">
+          <p id="name-error" class="error"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <p id="email-hint" class="hint">Use the format name@example.com.</p>
+          <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hint email-error">
+          <p id="email-error" class="error"></p>
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <p id="subject-hint" class="hint">Summarise your message in a few words.</p>
+          <input type="text" id="subject" name="subject" maxlength="120" required aria-describedby="subject-hint subject-error">
+          <p id="subject-error" class="error"></p>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <p id="message-hint" class="hint">Write between 10 and 2000 characters.</p>
+          <textarea id="message" name="message" rows="6" minlength="10" maxlength="2000" required aria-describedby="message-hint message-error"></textarea>
+          <p id="message-error" class="error"></p>
+        </div>
+        <button type="submit" disabled>Check message</button>
+      </form>
+
+      <p id="form-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="direct-title">
+      <h2 id="direct-title">Other ways to reach me</h2>
+      <address>
+        <ul>
+          <li>Email: <a href="mailto:alex.smith@example.com">alex.smith@example.com</a></li>
+          <li><a href="https://github.com/your-username">View my code on GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/your-username">Connect with me on LinkedIn</a></li>
+        </ul>
+        <p>Based in [Your city]</p>
+      </address>
+    </section>
+  </main>
+
+  <footer>
+    <address>
+      Contact Alex Smith: <a href="mailto:alex.smith@example.com">alex.smith@example.com</a>
+    </address>
+    <nav aria-label="Social profiles">
+      <ul>
+        <li><a href="https://github.com/your-username">Alex Smith on GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/your-username">Alex Smith on LinkedIn</a></li>
+      </ul>
+    </nav>
+    <p><small>&copy; 2026 Alex Smith</small></p>
+  </footer>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
